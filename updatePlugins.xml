@@ -1,8 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <plugins>
-  <plugin id="org.intellij.adoc"
-          url="https://github.com/dschipunov/idea-plugins-releases/releases/download/v0.1.0/intellij-plugin-0.1.0-SNAPSHOT-all.jar"
-          version="0.1.0">
-    <idea-version since-build="262"/>
+  <plugin id="org.intellij.adoc" url="https://github.com/dschipunov/idea-plugins-releases/releases/download/v0.1.0/intellij-plugin-0.1.0-SNAPSHOT-all.jar" version="0.1.0">
+    <idea-version since-build="262" />
+  </plugin>
+  <plugin id="uos.dev.restcli.idea-rest-client" url="https://github.com/dschipunov/idea-plugins-releases/releases/download/rest-client-v0.1.0/idea-rest-client-0.1.0.jar" version="0.1.0">
+    <idea-version since-build="262" />
   </plugin>
 </plugins>
